@@ -1,0 +1,11 @@
+Git hub
+
+first create the repository on GitHub website.
+
+create the empty folder in the local
+open that folder in the git bash here
+in git bash first run this command
+git init (Initialized empty Git repository )
+next : open the github website and copy the path which showed in the repository
+and run this command
+git remote add 'aliasing name' 'copied pathname'

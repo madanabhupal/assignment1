@@ -1,0 +1,4 @@
+| Command         | Shows                            | Purpose                          |
+| --------------- | -------------------------------- | -------------------------------- |
+| `git remote`    | Remote names only                | Quick list of remote aliases     |
+| `git remote -v` | Remote names + URLs (fetch/push) | See where your repo is connected |
