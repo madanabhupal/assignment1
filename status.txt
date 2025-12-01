@@ -3,3 +3,5 @@ git status is a command used in Git version control system to display the state 
 
 git add . 
 git add is used to add the files to staging layer
+
+git commit -m "Your commit message here" 
